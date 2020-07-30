@@ -1,0 +1,8 @@
+- Website: [https://wisebadges.osoc.be](https://wisebadges.osoc.be/)
+- [Github](https://github.com/Wise-Badges)
+- [Communication plan](https://docs.google.com/document/d/1l0AZbJk9eFqchswjuKWBTVkor2f8gfKpS0xxMIEyNrg/edit#)
+- [Pitch](https://drive.google.com/file/d/1EJ3awE-MxgjyTaoHXam97X_OfMe60VTl/view?usp=sharing)
+- Social media:
+  - [Twitter](https://twitter.com/wisebadges)
+  - [LinkedIn](https://www.linkedin.com/in/wisebadges)
+  - [Instagram](https://www.instagram.com/wisebadges/)

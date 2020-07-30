@@ -24,7 +24,7 @@ $color-red: #DF7668;
 ```
 
 # Fonts
-For fonts we have used Montserrat throughout the whole website. To see specific typography, you can visit the live [website](https://www.figma.com/file/Z0CXSEDbYkIGrhknq4Iion/Bridges-2020-Final?node-id=221%3A957) or take a look at our [screen designs on Figma](https://wisebadges.osoc.be/).
+For fonts we have used Montserrat throughout the whole website. To see specific typography, you can visit the live [website](https://www.figma.com/file/Z0CXSEDbYkIGrhknq4Iion/Bridges-2020-Final?node-id=221%3A957) or take a look at our [screen designs on Figma](https://wisebadges.osoc.be/). You can use Montserrat freely under the Open Font License, download link can be found on [Google Fonts](https://fonts.google.com/specimen/Montserrat).
 
 # Badges
 ## Template

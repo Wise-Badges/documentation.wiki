@@ -3,7 +3,7 @@ Design files have been placed in a [Google Drive folder](https://drive.google.co
 # Logo
 The logo has been made in Illustrator, the vector files can be found in the Google Drive.
 # Color palette
-The colors have not been translated to any other color space such as CMYK, PMS, ... If needed, with the right (print) testing, feel free to add these additional color spaces. For the Creative Cloud, and .ase file has been uploaded in the Google Drive, this file can be imported in Illustrator to avoid. In the `Swatches` panel, you can click on the hamburger icon, go to `Open Swatch Library > Other Library` and select the .ase file. This way you can ensure you're using the right colors.
+The colors have not been translated to any other color space such as CMYK, PMS, ... If needed, with the right (print) testing, feel free to add these additional color spaces. Within the Creative Cloud app, a [.ase file](https://drive.google.com/file/d/1mq5gPYVwCehh_WNAKyf3I1KKu2nWyPKP/view?usp=sharing) has been uploaded in the Google Drive that can be used. This file can be imported in Illustrator for example. In the `Swatches` panel, you can click on the hamburger icon, go to `Open Swatch Library > Other Library` and select the [.ase file](https://drive.google.com/file/d/1mq5gPYVwCehh_WNAKyf3I1KKu2nWyPKP/view?usp=sharing). The color library will be shown and ready to use. This way you can ensure you're using the right colors.
 * **Dark:** #0B1147 - used for background on the website.
 * **Purple dark:** #331F9F
 * **Purple light:** #7C6DF1
@@ -28,7 +28,7 @@ For fonts we have used Montserrat throughout the whole website. To see specific 
 
 # Badges
 ## Template
-To create new badges, you can start from the existing Illustrator file in the Google Drive file, a template has been made as well, which has the right artboard and shape size for each shape. There are a few guidelines you can follow:
+To create new badges, you can start from the existing [Illustrator file](https://drive.google.com/file/d/14TmVlKNStSpl7YGe20g8JvvFKIABHJjV/view?usp=sharing) in the Google Drive file, a template has been made as well, which has the right artboard and shape size for each shape. There are a few guidelines you can follow:
 1. Only use colors from the color palette, white can be used as well if necesarry.
 2. Don't use the dark color as a background for the badges, the website itself uses this color for its background.
 3. Strokes are used in the dark color.

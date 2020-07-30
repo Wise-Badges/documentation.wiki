@@ -10,6 +10,17 @@ The colors have not been translated to any other color space such as CMYK, PMS, 
 * **Mint:** #A3F7E9
 * **Pink:** #E598C9
 * **Red:** #DF7668
+
+Little sidenote: would be very helpful if there was a way to add these colors as global styles in the Vue framework on the frontend. This way, errors could be avoided. For example:
+```
+$color-dark: #0B1147;
+$color-purpleDark: #331F9F;
+$color-purpleLight: #7C6DF1;
+$color-yellow: #FCDC3A;
+$color-mint: #A3F7E9;
+$color-pink: #E598C9;
+$color-red: #DF7668;
+```
 # Badges
 ## Template
 To create new badges, you can start from the existing Illustrator file in the Google Drive file, a template has been made as well, which has the right artboard and shape size for each shape. There are a few guidelines you can follow:

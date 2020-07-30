@@ -1,4 +1,5 @@
 Design files have been placed in a [Google Drive folder](https://drive.google.com/drive/folders/1lh_oYnN_dCttErNknnD8QqDv6ckVzrLs?usp=sharing).
+
 # Logo
 The logo has been made in Illustrator, the vector files can be found in the Google Drive.
 # Color palette
@@ -21,6 +22,10 @@ $color-mint: #A3F7E9;
 $color-pink: #E598C9;
 $color-red: #DF7668;
 ```
+
+# Fonts
+For fonts we have used Montserrat throughout the whole website. To see specific typography, you can visit the live [website](https://www.figma.com/file/Z0CXSEDbYkIGrhknq4Iion/Bridges-2020-Final?node-id=221%3A957) or take a look at our [screen designs on Figma](https://wisebadges.osoc.be/).
+
 # Badges
 ## Template
 To create new badges, you can start from the existing Illustrator file in the Google Drive file, a template has been made as well, which has the right artboard and shape size for each shape. There are a few guidelines you can follow:
@@ -37,3 +42,5 @@ There are four different shapes the badges can be portrayed in. Note that **all*
 * Hexagon
 # Screendesigns
 Screendesigns can be viewed on [Figma](https://www.figma.com/file/Z0CXSEDbYkIGrhknq4Iion/Bridges-2020-Final?node-id=138%3A161). This Figma is a **view-only** file and is the final design which was made during osoc20. If you can want to contribute further on these files, you can duplicate the Figma file and share the new file.
+# Social Media
+During osoc20, we created several social media accounts, however besides the general design (colors), there are no guidelines described. Feel free to contribute to specific guidelines so our social media looks magical!

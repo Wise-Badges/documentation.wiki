@@ -1,8 +1,7 @@
-# Design
 Design files have been placed in a [Google Drive folder](https://drive.google.com/drive/folders/1lh_oYnN_dCttErNknnD8QqDv6ckVzrLs?usp=sharing).
-## Logo
+# Logo
 The logo has been made in Illustrator, the vector files can be found in the Google Drive.
-## Color palette
+# Color palette
 The colors have not been translated to any other color space such as CMYK, PMS, ... If needed, with the right (print) testing, feel free to add these additional color spaces. For the Creative Cloud, and .ase file has been uploaded in the Google Drive, this file can be imported in Illustrator to avoid. In the `Swatches` panel, you can click on the hamburger icon, go to `Open Swatch Library > Other Library` and select the .ase file. This way you can ensure you're using the right colors.
 * **Dark:** #0B1147 - used for background on the website.
 * **Purple dark:** #331F9F
@@ -11,19 +10,19 @@ The colors have not been translated to any other color space such as CMYK, PMS, 
 * **Mint:** #A3F7E9
 * **Pink:** #E598C9
 * **Red:** #DF7668
-## Badges
-### Template
+# Badges
+## Template
 To create new badges, you can start from the existing Illustrator file in the Google Drive file, a template has been made as well, which has the right artboard and shape size for each shape. There are a few guidelines you can follow:
 1. Only use colors from the color palette, white can be used as well if necesarry.
 2. Don't use the dark color as a background for the badges, the website itself uses this color for its background.
 3. Strokes are used in the dark color.
 4. Strokes width is 5pt (on the artboard sizes from the template files).
 5. Illustrations are simple and do not contain highlights, shadows.
-### Shapes
+## Shapes
 There are four different shapes the badges can be portrayed in. Note that **all** those shapes have the same height. The width varies a little, the hexagon is smaller whilst the triangle has a bigger width. 
 * Circle
 * Square
 * Triangle
 * Hexagon
-## Screendesigns
+# Screendesigns
 Screendesigns can be viewed on [Figma](https://www.figma.com/file/Z0CXSEDbYkIGrhknq4Iion/Bridges-2020-Final?node-id=138%3A161). This Figma is a **view-only** file and is the final design which was made during osoc20. If you can want to contribute further on these files, you can duplicate the Figma file and share the new file.

@@ -10,8 +10,8 @@ The logo has been made in Illustrator, the vector files can be found in the Goog
 * **Mint:** #A3F7E9
 * **Pink:** #E598C9
 * **Red:** #DF7668
-##Badges
-There are four different shapes the badges can be portrayed in. Note that **all** those shapes have the same height. The same width applies for all of them except the triangle. To create new badges, you can start from the existing Illustrator file in the Google Drive file.
+## Badges
+There are four different shapes the badges can be portrayed in. Note that **all** those shapes have the same height. The width varies a little, the hexagon is smaller whilst the triangle has a bigger width. To create new badges, you can start from the existing Illustrator file in the Google Drive file, a template has been made as well, which has the right artboard and shape size for each shape.
 * Circle
 * Square
 * Triangle

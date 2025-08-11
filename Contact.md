@@ -5,7 +5,6 @@
 | Asja Dabaut          | Communication                  |
 | Freya Van Speybroeck | Badge API                      |
 | Ward Beyens          | Twitter Service                |
-| Michiel Leyman       | Coach                          |
 | Bert Jehoul          | Coach                          |
 
 # Contact

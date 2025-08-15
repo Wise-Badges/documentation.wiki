@@ -34,10 +34,6 @@
 * [LinkedIn](https://www.linkedin.com/in/wardbeyens/)
 * [Github](https://github.com/wardbeyens)
 
-**Michiel Leyman**
-* [Twitter @MichielLeyman](https://twitter.com/michielleyman?lang=en)
-* [LinkedIn](https://www.linkedin.com/in/michiel-leyman/)
-
 **Bert Jehoul**
 * [Twitter @jeborsel](https://twitter.com/jeborsel)
 * [LinkedIn](https://www.linkedin.com/in/bertjehoul/)
